@@ -1,0 +1,18 @@
+JOJO.PIXELBEADS — COMO ABRIR NO VS CODE
+
+1. Extraia o arquivo Jojo.pixelbeads.zip.
+2. Abra o Visual Studio Code.
+3. Clique em Arquivo > Abrir Pasta.
+4. Selecione a pasta Jojo.pixelbeads que foi extraída.
+5. Abra o arquivo index.html.
+6. Para visualizar, clique com o botão direito no index.html e escolha "Open with Live Server" (se tiver a extensão Live Server).
+   Se não tiver, abra o index.html diretamente no navegador.
+
+Páginas:
+- index.html: página principal / coleção
+- detalhes.html: detalhes da Nossa Senhora Aparecida
+- cadastro.html: cadastro, busca, edição e exclusão de produtos
+
+Observação:
+O cadastro usa localStorage do navegador. Os dados ficam salvos no navegador em que você estiver testando.
+As fotos dos produtos foram recortadas das imagens de referência do Figma que você enviou.
