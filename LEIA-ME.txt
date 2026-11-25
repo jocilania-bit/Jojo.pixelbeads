@@ -1,0 +1,20 @@
+JOJO.PIXELBEADS — COMO ABRIR NO VS CODE
+
+1. Extraia o arquivo ZIP.
+2. Abra o Visual Studio Code.
+3. Clique em Arquivo > Abrir Pasta.
+4. Selecione a pasta Jojo.pixelbeads.
+5. Abra index.html e use Open with Live Server para visualizar.
+
+Páginas públicas:
+- index.html: página inicial e coleção
+- detalhes.html: detalhes de produto
+- cadastro.html: cadastro de produtos já existente
+- sobre.html: informações sobre a autora
+
+Área administrativa:
+- admin.html: página de login
+- admin-objetos.html: formulário e tabela de objetos
+- admin-usuarios.html: formulário e tabela de usuários
+
+Observação: esta atividade apresenta a estrutura HTML. Os formulários e botões administrativos são demonstrativos e ainda não realizam autenticação ou operações de banco de dados.
