@@ -7,24 +7,42 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="topo">
-    <a class="marca" href="index.html">🧸 Jojo.pixelbeads</a>
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="index2.html">Segundo layout</a>
-      <a href="index.html#colecao">Produtos</a>
-      <a href="cadastro.html">Cadastro</a>
-      <div class="menu-admin">
-        <a href="admin.html">Admin</a>
-        <div class="submenu">
-          <a href="admin.html">Login</a>
-          <a href="admin-objetos.html">Cadastro de objetos</a>
-          <a href="admin-usuarios.html">Cadastro de usuários</a>
-        </div>
-      </div>
-    </nav>
-  </header>
+ <header class="topo">
 
+  <a class="marca" href="index.html">
+    🧸 Jojo.pixelbeads
+  </a>
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+  <label for="menu-toggle" class="abrir-menu">
+    ☰
+  </label>
+
+  <nav class="navegacao">
+
+    <label for="menu-toggle" class="fechar-menu">
+      ✕
+    </label>
+
+    <a href="index.html">Início</a>
+    <a href="index2.html">Segundo layout</a>
+    <a href="#colecao">Produtos</a>
+    <a href="cadastro.html">Cadastro</a>
+
+    <div class="menu-admin">
+      <a href="admin.html">Admin</a>
+
+      <div class="submenu">
+        <a href="admin.html">Login</a>
+        <a href="admin-objetos.html">Cadastro de objetos</a>
+        <a href="admin-usuarios.html">Cadastro de usuários</a>
+      </div>
+    </div>
+
+  </nav>
+
+</header>
   <main class="container">
     <section class="banner">
       <h1>Pequenos detalhes, grandes significados! 💗</h1>

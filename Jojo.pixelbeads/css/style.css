@@ -562,3 +562,163 @@ footer a {
         margin: 20px auto;
     }
 }
+.abrir-menu {
+  display: block !important;
+  font-size: 35px;
+  color: red !important;
+  cursor: pointer;
+}
+/* MENU RESPONSIVO */
+
+.topo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.menu-toggle {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.abrir-menu {
+  display: block;
+  font-size: 28px;
+  color: var(--rosa-escuro);
+  cursor: pointer;
+}
+
+.navegacao {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 5%;
+  z-index: 100;
+  min-width: 190px;
+  padding: 18px;
+  background: var(--rosa-claro);
+  border-radius: 0 0 10px 10px;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.navegacao a {
+  text-decoration: none;
+  color: var(--texto);
+}
+
+.fechar-menu {
+  display: none;
+  text-align: right;
+  font-size: 24px;
+  color: var(--rosa-escuro);
+  cursor: pointer;
+}
+
+.menu-toggle:checked ~ .navegacao {
+  display: flex;
+}
+
+.menu-toggle:checked ~ .abrir-menu {
+  display: none;
+}
+
+.menu-toggle:checked ~ .navegacao .fechar-menu {
+  display: block;
+}
+
+/* ABRIR COM O MOUSE */
+@media (hover: hover) and (min-width: 651px) {
+  .topo:hover .navegacao {
+    display: flex;
+  }
+
+  .topo:hover .abrir-menu {
+    display: none;
+  }
+
+  .topo:hover .fechar-menu {
+    display: block;
+  }
+}
+
+/* IMPRESSÃO */
+@media print {
+  .navegacao,
+  .abrir-menu,
+  .fechar-menu {
+    display: none !important;
+  }
+}
+
+/* CORREÇÃO FINAL DO MENU */
+
+/* Esconde o checkbox visualmente */
+.menu-toggle {
+  display: none !important;
+}
+
+/* Botão de abrir */
+.abrir-menu {
+  display: block;
+  cursor: pointer;
+  font-size: 28px;
+  color: var(--rosa-escuro);
+}
+
+/* Menu fechado */
+.topo nav.navegacao {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 5%;
+  width: 190px;
+  padding: 18px;
+  background: var(--rosa-claro);
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 5px 15px #49333f20;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+}
+
+/* Abre pelo clique */
+.menu-toggle:checked ~ nav.navegacao {
+  display: flex;
+}
+
+/* Esconde abrir quando estiver aberto */
+.menu-toggle:checked ~ .abrir-menu {
+  display: none;
+}
+
+/* Botão fechar */
+.fechar-menu {
+  display: none;
+  text-align: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-toggle:checked ~ nav.navegacao .fechar-menu {
+  display: block;
+}
+
+/* Abre ao passar o mouse no computador */
+@media (hover: hover) and (min-width: 651px) {
+  .topo:hover nav.navegacao {
+    display: flex;
+  }
+
+  .topo:hover .abrir-menu {
+    display: none;
+  }
+
+  .topo:hover .fechar-menu {
+    display: block;
+  }
+}
